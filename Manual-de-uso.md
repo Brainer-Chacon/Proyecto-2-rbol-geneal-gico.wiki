@@ -1,5 +1,52 @@
-**Manual de uso**
+# **Manual de uso**
 
-En esta seccion de la wiki se estara dando un manual de uso de como poder utilizar el programa, esto se explicara de paso a paso utilizando imagenes para que el usuario pueda entender de manera clara y sencilla.
+El objetivo de esta seccion de la wiki se estara dando un manual de uso de como poder utilizar el programa, esto se explicara de paso a paso utilizando imagenes para que el usuario pueda entender de manera clara y sencilla.
 
-EN DESARROLLO
+### **1. Como agregar una persona**
+
+Para poder agregar una nueva persona dentro del programa de arbol genealogico se necesitara ingresar los datos correspondientes que se solicitan en el siguiente apartado.
+
+<img width="397" height="583" alt="GUI Agregar" src="https://github.com/user-attachments/assets/e6ae673b-1301-4304-8c77-ad63794e2b53" />
+
+Tome en cuenta que para la mayoria de datos como cedula o nombre solamente tomara escribirlos directamente para poder ingresarlos, pero en casos especificos como para la fecha, coordenadas y edad, hay que ingresar los datos de manera correctas según lo pida el sistema.
+
+Para la **edad** se debe de ingresar como un numero entero, en caso de usar cualquier otra forma se devolvera un mensaje de error por la consola.
+
+Un ejemplo de error es el siguiente.
+
+<img width="369" height="91" alt="Screenshot 2025-11-19 120920" src="https://github.com/user-attachments/assets/da3ac953-9cd6-4d6f-892d-129a6e3bdd0f" />
+
+Para ingresar tanto las **coordenadas**, como la **fecha de nacimiento**, se debera de escribir dentro del apartado de la siguiente manera, se escribe un numero y seguido de este una coma, para despues ingresar el siguiente numero. En el caso de la fecha se requeriran tres numeros, dia, mes y año, mientras que las coordenadas solo se requeriran dos, en caso de ingresar más o menos de lo solicitado se devolvera un mensaje de error correspondiente.
+
+En esta imagen se puede ver un ejemplo de los datos ingresados correctamente.
+
+<img width="374" height="580" alt="Screenshot 2025-11-19 120002" src="https://github.com/user-attachments/assets/e4fd04e4-e93c-4368-8b9b-db04c6980fe0" />
+
+Ya teniendo agregado todos los datos necesarios solo se debera presionar el boton agregar logrando de esta manera crear un nuevo nodo que sera parte de tu arbol genealógico.
+
+**FALTA IMAGEN DE PERSONA CREADA**
+
+### **2. Formar un arbol genealogico**
+
+**FALTA TERMINAR EL PROGRAMA**
+
+### **3. Observar estadisticas**
+
+Para observar estadisticas simplemente se debe dede de presionar el boton estadisticas, el cual se encuentra en la parte de arriba a la derecha.
+
+<img width="213" height="51" alt="GUI STATBOT" src="https://github.com/user-attachments/assets/43e639ea-6df8-4660-b96b-a29810e8b1f3" />
+
+Habiendo hecho esto simplemente se ingresa a este apartado y puede observar diferentes estadisticas relacionadas con la distancia que tiene cada nodo familiar entre cada uno.
+
+**FALTA TERMINAR EL PROGRAMA**
+
+### **4. Observar ubicación en el mapa**
+
+Para observar el mapa simplemente se debe dede de presionar el boton mapa, el cual se encuentra en la parte de arriba a la derecha.
+
+<img width="211" height="50" alt="GUI botmapa" src="https://github.com/user-attachments/assets/439a144d-dee5-4987-880a-b58a0f8ad084" />
+
+Habiendo hecho esto simplemente se ingresa a este apartado y puede observar la ubicación en un mapa mundi de cada miembro del arbol genealógico.
+
+**FALTA TERMINAR EL PROGRAMA**
+
