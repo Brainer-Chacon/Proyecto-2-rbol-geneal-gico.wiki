@@ -1,4 +1,4 @@
-**Introducción**
+# **Introducción**
 
 El presente proyecto del curso Algoritmos y Bases de datos I, busca generar una aplicación de árboles genealógicos utilizando la escructura de datos conocida como grafos, de manera que se pueda modelar un linaje familiar como árbol y grafo coherente, de la misma manera lograr gestionar los datos esenciales de cada integrante del árbol genealógico y poder visualizar y analizar la red familiar en un mapa, incluyendo distancias, proximidad y direcciones geográficas.
 
