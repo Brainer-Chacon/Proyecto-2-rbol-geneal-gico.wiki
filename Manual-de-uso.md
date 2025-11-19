@@ -1,6 +1,6 @@
 # **Manual de uso**
 
-El objetivo de esta seccion de la wiki se estara dando un manual de uso de como poder utilizar el programa, esto se explicara de paso a paso utilizando imagenes para que el usuario pueda entender de manera clara y sencilla.
+El objetivo de esta seccion de la wiki es dar un manual de uso de como poder utilizar el programa, esto se explicara de paso a paso utilizando imagenes para que el usuario pueda entender de manera clara y sencilla.
 
 ### **1. Como agregar una persona**
 
