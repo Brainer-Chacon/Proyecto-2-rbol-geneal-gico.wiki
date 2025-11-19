@@ -1,8 +1,8 @@
-**Aprendizajes de este proyecto**
+# **Aprendizajes de este proyecto**
 
 Gracias a este proyecto logramos obtener diversos aprendizajes a nivel académicos, los cuales no hubiéramos podido comprender sin la elaboración de este trabajo, cada uno de estos será divido en puntos donde, pondremos el aprendizaje obtenido del proyecto junto a una reflexión del conocimiento que logramos obtener como equipo.
 
-**Aprendizajes técnicos y conceptuales**
+## **Aprendizajes técnicos y conceptuales**
 
 **1.** **Comprensión profunda de grafos y árboles**
 
@@ -38,7 +38,7 @@ Como última parte de los aprendizajes técnicos, este proyecto nos introdujo a 
 
 Aprendimos que las pruebas unitarias son una herramienta esencial para asegurar la calidad, estabilidad y confiabilidad del programa, ya que nos permiten detectar errores de manera temprana y confirmar que cada componente cumple su función correctamente. Además, este proyecto marcó nuestra introducción a la cultura del testing, mediante la ejecución de al menos diez pruebas automatizadas, con las cuales pudimos comprobar la funcionalidad y robustez del software desarrollado.
 
-**Aprendizajes metodológicos y de ingeniería**
+## **Aprendizajes metodológicos y de ingeniería**
 
 **1. Gestión de proyectos en equipo con control de versiones (GitHub)**
 
@@ -58,7 +58,7 @@ Como último punto, dentro de los aprendizajes metodológicos, este proyecto nos
 
 Durante este proceso, fortalecimos nuestras habilidades para exponer y justificar las decisiones de diseño ante un público evaluador, explicando con precisión los criterios de eficiencia, las estructuras de datos utilizadas y las posibles alternativas de solución. Este aprendizaje no solo consolidó nuestros conocimientos técnicos, sino también nuestras competencias comunicativas y de argumentación profesional.
 
-**Aprendizajes personales y de competencias blandas**
+## **Aprendizajes personales y de competencias blandas**
 
 **1. Trabajo colaborativo y comunicación técnica**
 
