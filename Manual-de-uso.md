@@ -16,7 +16,9 @@ Un ejemplo de error es el siguiente.
 
 <img width="369" height="91" alt="Screenshot 2025-11-19 120920" src="https://github.com/user-attachments/assets/da3ac953-9cd6-4d6f-892d-129a6e3bdd0f" />
 
-Para ingresar tanto las **coordenadas**, como la **fecha de nacimiento**, se debera de escribir dentro del apartado de la siguiente manera, se escribe un numero y seguido de este una coma, para despues ingresar el siguiente numero. En el caso de la fecha se requeriran tres numeros, dia, mes y año, mientras que las coordenadas solo se requeriran dos, en caso de ingresar más o menos de lo solicitado se devolvera un mensaje de error correspondiente.
+Para ingresar tanto las **coordenadas** se debera de escribir dentro del apartado de la siguiente manera, se escribe un numero y seguido de este una coma, para despues ingresar el siguiente numero. Para las coordenadas solo se requeriran dos numeros, en caso de ingresar más o menos de lo solicitado se devolvera un mensaje de error correspondiente.
+
+En el caso de la fecha se requeriran tres numeros, dia, mes y año, estos solo pueden ir divididos por - o /, en caso de usar otra forma de separación, o colocar un digito mayor de lo permitido, se devolvera un mensaje de error correspondiente.
 
 En esta imagen se puede ver un ejemplo de los datos ingresados correctamente.
 
