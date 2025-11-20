@@ -18,11 +18,11 @@ Un ejemplo de error es el siguiente.
 
 Para ingresar tanto las **coordenadas** se debera de escribir dentro del apartado de la siguiente manera, se escribe un numero y seguido de este una coma, para despues ingresar el siguiente numero. Para las coordenadas solo se requeriran dos numeros, en caso de ingresar más o menos de lo solicitado se devolvera un mensaje de error correspondiente.
 
-En el caso de la fecha se requeriran tres numeros, dia, mes y año, estos solo pueden ir divididos por - o /, en caso de usar otra forma de separación, o colocar un digito mayor de lo permitido, se devolvera un mensaje de error correspondiente.
+En el caso de la **fecha** se requeriran tres numeros, dia, mes y año, estos solo pueden ir divididos por - o /, en caso de usar otra forma de separación, o colocar un digito mayor de lo permitido, se devolvera un mensaje de error correspondiente.
 
 En esta imagen se puede ver un ejemplo de los datos ingresados correctamente.
 
-<img width="374" height="580" alt="Screenshot 2025-11-19 120002" src="https://github.com/user-attachments/assets/e4fd04e4-e93c-4368-8b9b-db04c6980fe0" />
+<img width="342" height="567" alt="Screenshot 2025-11-20 140138" src="https://github.com/user-attachments/assets/2c909adf-ec08-45c2-abca-1ad2281336c3" />
 
 Ya teniendo agregado todos los datos necesarios solo se debera presionar el boton agregar logrando de esta manera crear un nuevo nodo que sera parte de tu arbol genealógico.
 
