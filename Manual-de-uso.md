@@ -40,7 +40,14 @@ Para observar estadisticas simplemente se debe dede de presionar el boton estadi
 
 Habiendo hecho esto simplemente se ingresa a este apartado y puede observar diferentes estadisticas relacionadas con la distancia que tiene cada nodo familiar entre cada uno.
 
-**FALTA TERMINAR EL PROGRAMA**
+En la siguiente imagen se puede observar un ejemplo del programa funcionando.
+
+<img width="1043" height="564" alt="image" src="https://github.com/user-attachments/assets/91d84610-77fc-4693-8859-b531fa780399" />
+
+En caso de intentar entrar a esta sección sin haber llenado el arbol con mas de dos personas, el programa se vera de la siguiente manera.
+
+<img width="1037" height="564" alt="image" src="https://github.com/user-attachments/assets/a17c7963-14f8-419b-9ee9-fd06cd3475a6" />
+
 
 ### **4. Observar ubicación en el mapa**
 
