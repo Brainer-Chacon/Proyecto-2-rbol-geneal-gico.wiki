@@ -59,7 +59,9 @@ Habiendo hecho esto simplemente se ingresa a este apartado y puede observar la u
 
 <img width="1053" height="582" alt="Screenshot 2025-11-22 132457" src="https://github.com/user-attachments/assets/07c60781-d3ab-4271-827e-7a17b2b659ab" />
 
-Al presionar cualquiera de los iconos de persona, se puede observar una linea que lo conecta con sus demas familiares, y un texto que nos indica la distancia en Km de esa persona con los demás miembros de su familia.
+Al presionar cualquiera de los iconos de persona, se puede observar una linea que lo conecta con sus demas familiares, y un texto que nos indica la distancia en Km de esa persona con los demás miembros de su familia. En caso de querer quitar estas lineas solo se debe de presionar otra vez el nodo elegido, y este se borra.
+
+En esta imagen se puede ver un ejemplo de esto.
 
 <img width="1063" height="573" alt="image" src="https://github.com/user-attachments/assets/7da5294c-9901-4b76-b31a-a5dac5038859" />
 
