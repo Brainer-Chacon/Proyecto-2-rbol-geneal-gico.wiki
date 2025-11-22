@@ -24,7 +24,7 @@ En el caso de la **fecha** se requeriran tres numeros, dia, mes y año, estos so
 
 En esta imagen se puede ver un ejemplo de los datos ingresados correctamente.
 
-<img width="342" height="567" alt="Screenshot 2025-11-20 140138" src="https://github.com/user-attachments/assets/2c909adf-ec08-45c2-abca-1ad2281336c3" />
+<img width="426" height="583" alt="image" src="https://github.com/user-attachments/assets/e15c4e5d-7ee8-4ccb-b04b-688b53ec8891" />
 
 Ya teniendo agregado todos los datos necesarios solo se debera presionar el boton agregar logrando de esta manera crear un nuevo nodo que sera parte de tu arbol genealógico.
 
