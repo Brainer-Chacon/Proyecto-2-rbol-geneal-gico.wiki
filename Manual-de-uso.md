@@ -1,14 +1,16 @@
 # **Manual de uso**
 
-El objetivo de esta seccion de la wiki es dar un manual de uso de como poder utilizar el programa, esto se explicara de paso a paso utilizando imagenes para que el usuario pueda entender de manera clara y sencilla.
+El objetivo de esta sección de la wiki es ofrecer un manual de uso sobre cómo utilizar el programa. La explicación se presentará paso a paso, utilizando imágenes para que el usuario pueda comprenderlo de forma clara y sencilla.
 
 ### **1. Como agregar una persona**
 
-Para poder agregar una nueva persona dentro del programa de arbol genealogico se necesitara ingresar los datos correspondientes que se solicitan en el siguiente apartado.
+Para agregar una nueva persona en el programa del árbol genealógico, es necesario ingresar la información solicitada en el siguiente apartado.
 
 <img width="397" height="583" alt="GUI Agregar" src="https://github.com/user-attachments/assets/e6ae673b-1301-4304-8c77-ad63794e2b53" />
 
-Tome en cuenta que para la mayoria de datos como cedula o nombre solamente tomara escribirlos directamente para poder ingresarlos, pero en casos especificos como para la fecha, coordenadas y edad, hay que ingresar los datos de manera correctas según lo pida el sistema.
+Tome en cuenta que para la mayoria de datos como cedula, nombre y imagen solamente tomara escribirlos directamente para poder ingresarlos, pero en casos especificos como para la fecha, coordenadas y edad, hay que ingresar los datos de manera correctas según lo pida el sistema.
+
+Cabe aclarar que, para el caso de ingresar la imagen, primero se deberá cargar el archivo en la carpeta Resources y luego escribir el nombre del archivo en el apartado correspondiente. Solo se aceptan imágenes en formato .jpg y .png, no es necesario escribir el nombre de la imagen y ponerle .jpg o .png al final.
 
 Para la **edad** se debe de ingresar como un numero entero, en caso de usar cualquier otra forma se devolvera un mensaje de error por la consola.
 
@@ -59,7 +61,7 @@ Habiendo hecho esto simplemente se ingresa a este apartado y puede observar la u
 
 <img width="1053" height="582" alt="Screenshot 2025-11-22 132457" src="https://github.com/user-attachments/assets/07c60781-d3ab-4271-827e-7a17b2b659ab" />
 
-Al presionar cualquiera de los iconos de persona, se puede observar una linea que lo conecta con sus demas familiares, y un texto que nos indica la distancia en Km de esa persona con los demás miembros de su familia. En caso de querer quitar estas lineas solo se debe de presionar otra vez el nodo elegido, y este se borra.
+Al presionar cualquiera de los íconos de persona, se mostrará una línea que lo conecta con sus familiares, junto con un texto que indica la distancia en kilómetros entre esa persona y los demás miembros de su familia. En caso de querer ocultar estas líneas, simplemente vuelva a presionar el mismo nodo y estas se eliminarán.
 
 En esta imagen se puede ver un ejemplo de esto.
 
