@@ -6,11 +6,13 @@ El objetivo de esta sección de la wiki es ofrecer un manual de uso sobre cómo 
 
 Para agregar una nueva persona en el programa del árbol genealógico, es necesario ingresar la información solicitada en el siguiente apartado.
 
-<img width="397" height="583" alt="GUI Agregar" src="https://github.com/user-attachments/assets/e6ae673b-1301-4304-8c77-ad63794e2b53" />
+<img width="415" height="576" alt="image" src="https://github.com/user-attachments/assets/2512774c-44f3-4c2d-a597-e8808cdf175e" />
 
 Tome en cuenta que para la mayoria de datos como cedula, nombre y imagen solamente tomara escribirlos directamente para poder ingresarlos, pero en casos especificos como para la fecha, coordenadas y edad, hay que ingresar los datos de manera correctas según lo pida el sistema.
 
 Cabe aclarar que, para el caso de ingresar la imagen, primero se deberá cargar el archivo en la carpeta Resources y luego escribir el nombre del archivo en el apartado correspondiente. Solo se aceptan imágenes en formato .jpg y .png, no es necesario escribir el nombre de la imagen y ponerle .jpg o .png al final.
+
+Por otro lado en la seccion de **hijo de:** se debe de colocar el nombre del nodo al cual este nodo es hijo de, en caso de no tener padre, se le puede colocar null.
 
 Para la **edad** se debe de ingresar como un numero entero, en caso de usar cualquier otra forma se devolvera un mensaje de error por la consola.
 
@@ -24,7 +26,7 @@ En el caso de la **fecha** se requeriran tres numeros, dia, mes y año, estos so
 
 En esta imagen se puede ver un ejemplo de los datos ingresados correctamente.
 
-<img width="426" height="583" alt="image" src="https://github.com/user-attachments/assets/e15c4e5d-7ee8-4ccb-b04b-688b53ec8891" />
+<img width="345" height="577" alt="image" src="https://github.com/user-attachments/assets/fafa1e0b-faf1-43d1-a55f-72c10e9c8656" />
 
 Ya teniendo agregado todos los datos necesarios solo se debera presionar el boton agregar logrando de esta manera crear un nuevo nodo que sera parte de tu arbol genealógico.
 
