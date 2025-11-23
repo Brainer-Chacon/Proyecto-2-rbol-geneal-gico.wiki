@@ -59,12 +59,12 @@ Para observar el mapa simplemente se debe dede de presionar el boton mapa, el cu
 
 Habiendo hecho esto simplemente se ingresa a este apartado y puede observar la ubicación en un mapa mundi de cada miembro del arbol genealógico.
 
-<img width="1053" height="582" alt="Screenshot 2025-11-22 132457" src="https://github.com/user-attachments/assets/07c60781-d3ab-4271-827e-7a17b2b659ab" />
+<img width="1043" height="575" alt="image" src="https://github.com/user-attachments/assets/ffb9bfc1-ee26-4570-9b43-b4d844bc9230" />
 
 Al presionar cualquiera de los íconos de persona, se mostrará una línea que lo conecta con sus familiares, junto con un texto que indica la distancia en kilómetros entre esa persona y los demás miembros de su familia. En caso de querer ocultar estas líneas, simplemente vuelva a presionar el mismo nodo y estas se eliminarán.
 
 En esta imagen se puede ver un ejemplo de esto.
 
-<img width="1063" height="573" alt="image" src="https://github.com/user-attachments/assets/7da5294c-9901-4b76-b31a-a5dac5038859" />
+<img width="1052" height="579" alt="image" src="https://github.com/user-attachments/assets/184079ff-a50b-4d44-93b0-83f9affccfec" />
 
 
