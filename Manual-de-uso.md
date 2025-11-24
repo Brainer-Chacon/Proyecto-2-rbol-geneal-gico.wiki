@@ -34,7 +34,15 @@ Ya teniendo agregado todos los datos necesarios solo se debera presionar el boto
 
 ### **2. Formar un arbol genealogico**
 
-**FALTA TERMINAR EL PROGRAMA**
+Para formar un arbol genealogico se debe de agregar otros familiares, esto se agregan siguiendo el mismo proceso mostrado en el anterior paso donde se van creando paso por paso nuevos miembros de la familia, para crear nodos padre o hijo es necesario agregar el nombre del nodo padre al que el nodo hijo pertenece dentro de esta sección.
+
+<img width="227" height="69" alt="image" src="https://github.com/user-attachments/assets/215d01e7-d079-462a-a759-5e128cee2ff0" />
+
+Ingresando ahi el nombre el programa permite acomodar los nodos hijo indicando con una linea eso nodos hijos pertenecen a ese nodo padre y ordenandolos automaticamente.
+
+En esta imagen podemos observar un ejemplo de como se puede observar un arbol genealogico formado con los datos correctamente ingresados.
+
+**imagen**
 
 ### **3. Observar estadisticas**
 
