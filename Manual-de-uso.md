@@ -30,21 +30,7 @@ En esta imagen se puede ver un ejemplo de los datos ingresados correctamente.
 
 Ya teniendo agregado todos los datos necesarios solo se debera presionar el boton agregar logrando de esta manera crear un nuevo nodo que sera parte de tu arbol genealógico.
 
-**FALTA IMAGEN DE PERSONA CREADA**
-
-### **2. Formar un arbol genealogico**
-
-Para formar un arbol genealogico se debe de agregar otros familiares, esto se agregan siguiendo el mismo proceso mostrado en el anterior paso donde se van creando paso por paso nuevos miembros de la familia, para crear nodos padre o hijo es necesario agregar el nombre del nodo padre al que el nodo hijo pertenece dentro de esta sección.
-
-<img width="227" height="69" alt="image" src="https://github.com/user-attachments/assets/215d01e7-d079-462a-a759-5e128cee2ff0" />
-
-Ingresando ahi el nombre el programa permite acomodar los nodos hijo indicando con una linea eso nodos hijos pertenecen a ese nodo padre y ordenandolos automaticamente.
-
-En esta imagen podemos observar un ejemplo de como se puede observar un arbol genealogico formado con los datos correctamente ingresados.
-
-**imagen**
-
-### **3. Observar estadisticas**
+### **2. Observar estadisticas**
 
 Para observar estadisticas simplemente se debe dede de presionar el boton estadisticas, el cual se encuentra en la parte de arriba a la derecha.
 
@@ -61,7 +47,7 @@ En caso de intentar entrar a esta sección sin haber llenado el arbol con mas de
 <img width="1037" height="564" alt="image" src="https://github.com/user-attachments/assets/a17c7963-14f8-419b-9ee9-fd06cd3475a6" />
 
 
-### **4. Observar ubicación en el mapa**
+### **3. Observar ubicación en el mapa**
 
 Para observar el mapa simplemente se debe dede de presionar el boton mapa, el cual se encuentra en la parte de arriba a la derecha.
 
