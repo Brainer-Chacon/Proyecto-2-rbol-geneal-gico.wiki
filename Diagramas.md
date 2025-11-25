@@ -8,7 +8,7 @@ En esta seccíon podemos encontrar los principales diagramas creados para lograr
 
 ### **Diagrama de clases**
 
-<img width="1246" height="629" alt="Screenshot 2025-11-15 001230" src="https://github.com/user-attachments/assets/c9a96c31-e8c2-499e-9ec3-bd23bbb0b18a" />
+<img width="1028" height="570" alt="image" src="https://github.com/user-attachments/assets/b4de52a1-6cc8-4464-8bc8-7634aeed9170" />
 
 
 
