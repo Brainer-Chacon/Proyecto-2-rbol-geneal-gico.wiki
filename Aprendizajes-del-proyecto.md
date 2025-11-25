@@ -12,27 +12,19 @@ Uno de los aprendizajes más valiosos fue entender, desde la práctica, cómo ut
 
 También fue muy enriquecedor poder distinguir entre las estructuras de árbol y grafo, descubriendo que mientras el árbol refleja mejor las relaciones familiares y jerárquicas, el grafo permite representar conexiones más amplias y no lineales, como las relaciones geográficas. Esta comprensión no solo fortaleció nuestras habilidades técnicas, sino también nuestra forma de pensar y estructurar soluciones.
 
-**2. Implementación desde cero de un grafo en C#**
-
-Siguiendo con el tema de las estructuras de datos, y en específico los grafos, este proyecto nos permitió profundizar en su funcionamiento y aplicación práctica. Gracias a la experiencia obtenida, nuestro conocimiento sobre este tipo de estructura mejoró considerablemente, ya que pudimos entender de manera más cercana cómo operan internamente y cómo se representan sus relaciones y conexiones dentro del código.
-
-Con este proyecto, nuestro conocimiento sobre la implementación de grafos también mejoró significativamente. Tuvimos el reto de iniciar la construcción de la estructura de datos desde cero, sin ningún tipo de ayuda externa, lo que nos permitió comprender a fondo los conceptos clave detrás de su funcionamiento e implementación en código.
-
-Gracias a este proceso, logramos fortalecer nuestra comprensión de las listas de adyacencia, así como de los recorridos BFS y DFS, y del cálculo de distancias entre nodos. Este aprendizaje práctico nos ayudó a ver los grafos no solo como una estructura teórica, sino como una herramienta poderosa para resolver problemas reales de conexión y relaciones entre elementos.
-
-**3. Diseño orientado a objetos (POO)**
+**2. Diseño orientado a objetos (POO)**
 
 Aunque el diseño orientado a objetos es un tema que habíamos trabajado a lo largo del curso, este proyecto nos permitió profundizar aún más en su comprensión y aplicación práctica. Se trata de un concepto fundamental dentro del mundo de la programación, y en muchos lenguajes constituye la base para escribir código limpio, estructurado y mantenible.
 
 A través de este trabajo, pudimos aplicar principios clave como el uso de clases, la herencia y el encapsulamiento para representar personas, relaciones y ubicaciones dentro del árbol genealógico. Además, aprendimos la importancia de estructurar el código de forma modular y reutilizable, lo que facilita su comprensión y mejora su eficiencia.
 
-**4. Desarrollo de interfaces gráficas (GUI)**
+**3. Desarrollo de interfaces gráficas (GUI)**
 
 En el apartado de diseño de interfaces, también logramos un avance importante. Este proyecto nos retó a familiarizarnos con una nueva librería gráfica en C#, lo que representó un aprendizaje valioso para poder desarrollar un programa completamente funcional. A lo largo del proceso, mejoramos nuestra comprensión sobre cómo estructurar e implementar una interfaz gráfica (GUI) de manera organizada, clara y fácil de usar, pensando siempre en la experiencia del usuario final.
 
 Asimismo, pudimos fortalecer nuestra capacidad para integrar la lógica algorítmica con la presentación visual, logrando que el programa no solo funcione correctamente, sino que también sea intuitivo. Finalmente, aprendimos a manejar eventos —como clics sobre imágenes o interacciones con el mapa— y a representar datos geográficos de forma visual, lo que enriqueció aún más la funcionalidad de nuestra aplicación.
 
-**5. Diseño de pruebas unitarias**
+**4. Diseño de pruebas unitarias**
 
 Como última parte de los aprendizajes técnicos, este proyecto nos introdujo a un aspecto fundamental dentro del desarrollo de software: la importancia de las pruebas unitarias. Gracias a este proceso, comprendimos que contar con pruebas bien diseñadas permite verificar el correcto funcionamiento del código sin depender de ensayos manuales durante la demostración o defensa del proyecto.
 
